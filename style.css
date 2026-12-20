@@ -758,3 +758,144 @@ footer strong {
     }
 
 }
+
+/* =========================================
+   NAVEGAÇÃO ENTRE PÁGINAS
+========================================= */
+
+.topo-conteudo {
+    max-width: 1100px;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.navegacao a {
+    padding: 8px 9px;
+    border-radius: 10px;
+    color: #42665e;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navegacao a:hover,
+.navegacao a.ativo {
+    background: #eaf8f1;
+    color: #087f5b;
+}
+
+.secao h1 {
+    margin-bottom: 10px;
+    color: #075d43;
+    font-size: 32px;
+    line-height: 1.15;
+}
+
+.sobretitulo {
+    margin-bottom: 8px;
+    color: #168357;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.caixa h2,
+.etapa h2 {
+    margin: 0 0 9px;
+    color: #087f5b;
+    font-size: 18px;
+}
+
+.etapa h2 {
+    margin-bottom: 2px;
+}
+
+.alerta p {
+    margin-top: 6px;
+}
+
+.botao-secundario {
+    margin-top: 22px;
+}
+
+.botao-claro {
+    margin-top: 20px;
+    background: #ffffff;
+    color: #075d43;
+}
+
+.campanha h1 {
+    font-size: 32px;
+}
+
+.campanha .sobretitulo {
+    color: #b7e5d1;
+}
+
+footer p {
+    margin-top: 12px;
+}
+
+.menu-inferior a.ativo {
+    color: #087f5b;
+    font-weight: bold;
+}
+
+.quiz .pergunta {
+    min-width: 0;
+    margin: 0;
+}
+
+.quiz .pergunta legend {
+    font-weight: bold;
+}
+
+.quiz input {
+    accent-color: #087f5b;
+    margin-right: 5px;
+}
+
+.quiz button:focus-visible,
+.botao:focus-visible,
+a:focus-visible {
+    outline: 3px solid #e6a700;
+    outline-offset: 3px;
+}
+
+@media (max-width: 899px) {
+    .navegacao {
+        display: none;
+    }
+
+    .topo-conteudo {
+        max-width: 500px;
+    }
+
+    body {
+        padding-bottom: 70px;
+    }
+
+    .menu-inferior {
+        display: flex;
+    }
+}
+
+@media (min-width: 900px) {
+    .topo-conteudo {
+        padding: 0 16px;
+    }
+
+    .menu-inferior {
+        display: none;
+    }
+
+    body {
+        padding-bottom: 0;
+    }
+}

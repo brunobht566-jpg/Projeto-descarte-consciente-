@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Teste seus conhecimentos sobre o descarte consciente de resíduos de saúde.">
+    <title>Quiz - Descarte Consciente</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo"><div class="topo-conteudo">
+        <a href="index.html" class="logo" aria-label="Descarte Consciente - página inicial"><span class="logo-folha" aria-hidden="true"></span><span class="logo-texto"><strong>Descarte<br>Consciente</strong><span>Educa Ambiente</span></span></a>
+        <nav class="navegacao" aria-label="Navegação principal"><a href="index.html">Início</a><a href="perfurocortantes.html">Perfurocortantes</a><a href="medicamentos.html">Medicamentos</a><a href="trabalhadores.html">Proteção</a><a href="etapas.html">Etapas</a><a href="campanha.html">Campanha</a><a class="ativo" href="quiz.html" aria-current="page">Quiz</a></nav>
+    </div></header>
+    <main><section class="secao">
+        <p class="sobretitulo">Aprender também pode ser divertido</p>
+        <h1>Teste seus conhecimentos</h1>
+        <p class="descricao">Responda às três perguntas para conferir o que aprendeu.</p>
+        <form class="quiz" id="quiz">
+            <fieldset class="pergunta"><legend>1. Como deve ser acondicionado um perfurocortante usado em casa?</legend>
+                <label><input type="radio" name="q1" value="0" required> Solto no lixo comum</label>
+                <label><input type="radio" name="q1" value="1"> Em recipiente rígido e resistente à perfuração</label>
+            </fieldset>
+            <fieldset class="pergunta"><legend>2. O que fazer com medicamento vencido?</legend>
+                <label><input type="radio" name="q2" value="0" required> Jogar na pia</label>
+                <label><input type="radio" name="q2" value="1"> Procurar ponto de recebimento oficialmente reconhecido</label>
+            </fieldset>
+            <fieldset class="pergunta"><legend>3. Por que o descarte correto é importante?</legend>
+                <label><input type="radio" name="q3" value="1" required> Para proteger trabalhadores, comunidade e meio ambiente</label>
+                <label><input type="radio" name="q3" value="0"> Porque o resíduo deixa de existir no lixo</label>
+            </fieldset>
+            <button type="submit">Ver resultado</button>
+            <p id="resultado" role="status" aria-live="polite"></p>
+        </form>
+    </section></main>
+    <footer><strong>Educa Ambiente — Descarte Consciente</strong><p>SENAC • Curso Técnico em Enfermagem<br>Turma XXXVIII • Alfenas - MG • 2026</p></footer>
+    <nav class="menu-inferior" aria-label="Navegação rápida"><a href="index.html"><span aria-hidden="true">⌂</span>Início</a><a href="perfurocortantes.html"><span aria-hidden="true">▤</span>Descarte</a><a href="campanha.html"><span aria-hidden="true">⚑</span>Campanha</a><a class="ativo" href="quiz.html" aria-current="page"><span aria-hidden="true">?</span>Quiz</a></nav>
+</body>
+</html>
